@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pragya Mittal | Developer in cloud and machine learning</title>
+  <meta name="description" content="Portfolio of Pragya Mittal, B.Tech Computer Science student at VIT-AP University.">
+  <link rel="icon" href="assets/paw.svg" type="image/svg+xml">
+  <script>
+    // Set the theme before the page paints, so it never flashes the wrong one.
+    (function () {
+      var t;
+      try { t = localStorage.getItem("theme"); } catch (e) {}
+      if (!t) t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.dataset.theme = t;
+    })();
+  </script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <a class="logo" href="#top" aria-label="Pragya Mittal, back to top">
+      <img src="assets/paw.svg" alt="" width="34" height="34"> Pragya
+    </a>
+    <nav aria-label="Main">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#writing">Writing</a>
+      <a href="#beyond">Hobbies</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="theme" id="theme" type="button" aria-label="Switch to dark theme">
+      <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500z"/></svg>
+      <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.500"/><path d="M12 2v2.500M12 19.500V22M2 12h2.500M19.500 12H22M5 5l1.800 1.800M17.200 17.200L19 19M19 5l-1.800 1.800M6.800 17.200L5 19"/></svg>
+    </button>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-text">
+        <h1>Hey! I’m Pragya, a <span class="g">developer</span> &amp; <span class="v">ML&nbsp;builder.</span></h1>
+        <p>I’m a Computer Science student at VIT-AP University in Amaravati, building phishing detectors, emotion-reading vision apps and serverless systems on AWS.</p>
+        <div class="actions">
+          <a class="btn" href="#work">See my projects</a>
+          <a class="btn alt" href="assets/Pragya-Mittal-Resume.pdf" download="Pragya-Mittal-Resume.pdf">Download resume</a>
+          <a class="btn plain" href="mailto:pragyaagrasenmittal@gmail.com">Email me</a>
+        </div>
+      </div>
+
+      <div class="portrait">
+        <svg class="garden" viewBox="0 0 500 500" aria-hidden="true">
+          <defs>
+            <g id="vine">
+              <path class="stem" d="M0 0C-8-60 8-120 0-200"/>
+              <path class="stem" d="M0-30C-20-30-52-45-46-62S-10-55 0-30M0-60C20-60 52-75 46-92S10-85 0-60M0-100C-20-100-52-115-46-132S-10-125 0-100M0-130C20-130 52-145 46-162S10-155 0-130M0-170C-18-175-35-200-22-210S-2-195 0-170"/>
+            </g>
+          </defs>
+          <use href="#vine" transform="translate(130 400) rotate(-38)"/>
+          <use href="#vine" transform="translate(370 400) rotate(38)"/>
+          <use href="#vine" transform="translate(150 230) rotate(-22) scale(.8)"/>
+          <use href="#vine" transform="translate(360 240) rotate(24) scale(.85)"/>
+          <g class="dots">
+            <circle cx="70" cy="140" r="14"/><circle cx="105" cy="90" r="7"/><circle cx="235" cy="35" r="11"/>
+            <circle cx="280" cy="50" r="6"/><circle cx="420" cy="110" r="16"/><circle cx="455" cy="180" r="8"/>
+            <circle cx="40" cy="270" r="8"/><circle cx="462" cy="300" r="12"/><circle cx="180" cy="55" r="5"/>
+            <circle cx="60" cy="380" r="11"/><circle cx="440" cy="410" r="6"/>
+          </g>
+        </svg>
+        <img class="avatar" src="assets/avatar.jpg" width="736" height="736"
+             alt="Illustrated avatar: a sleepy girl in round glasses with a ginger kitten napping on her head">
+      </div>
+    </section>
+
+    <section class="band work" id="work">
+      <h2>Things I’ve built</h2>
+
+      <article class="project featured">
+        <div>
+          <h3>Cloud phishing URL detection on AWS</h3>
+          <p class="when">January 2025 to present</p>
+          <ul>
+            <li>A complete serverless detection system using Lambda, S3, DynamoDB, API Gateway, IAM and CloudWatch.</li>
+            <li>A model that classifies URLs from lexical features, served through FastAPI and stored in S3.</li>
+            <li>Every prediction is recorded in DynamoDB, with least-privilege IAM roles and CloudWatch monitoring.</li>
+          </ul>
+        </div>
+        <ol class="flow" aria-label="How a URL moves through the system">
+          <li>URL comes in</li><li>API Gateway</li><li>Lambda runs the model</li><li>Result saved in DynamoDB</li>
+        </ol>
+      </article>
+
+      <div class="pair">
+        <article class="project">
+          <h3>Phishing URL detector with explanations</h3>
+          <p class="when">January 2025 to present</p>
+          <p>A Logistic Regression and XGBoost classifier that uses SHAP to show why a URL was flagged. It reads signals such as length, subdomains, hyphens, IP addresses and words like “login” and “verify”.</p>
+          <p>Deployed on Hugging Face Spaces with a colour-coded Gradio interface.</p>
+          <ul class="tags"><li>XGBoost</li><li>SHAP</li><li>Gradio</li></ul>
+        </article>
+        <article class="project">
+          <h3>Real-time emotion detection</h3>
+          <p class="when">January 2025 to present</p>
+          <p>Finds faces in images or a webcam feed and classifies seven emotions with confidence scores, using RetinaFace for detection and DeepFace for classification.</p>
+          <p>Deployed on Hugging Face Spaces, and tested against changing light and face angles.</p>
+          <ul class="tags"><li>RetinaFace</li><li>DeepFace</li><li>Gradio</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="band about" id="about">
+      <h2>About me</h2>
+      <div class="about-grid">
+        <div>
+          <h3>Education</h3>
+          <p><strong>B.Tech in Computer Science and Engineering</strong><br>VIT-AP University, Amaravati<br>January 2024 to January 2028<br>GPA 8.52/10 up to 5th semester</p>
+          <h3>Certifications</h3>
+          <ul class="certs">
+            <li><strong>Hedera Certified Developer Associate</strong> The Hashgraph Association, June 2026</li>
+            <li><strong>Hedera Certified Foundation</strong> The Hashgraph Association, June 2026</li>
+            <li><strong>Wadhwani Entrepreneurship</strong> Wadhwani Foundation, November 2025</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Languages</h3>
+          <ul class="tags"><li>Python</li><li>Java</li><li>C</li><li>C++</li><li>JavaScript</li><li>HTML</li><li>JSON</li></ul>
+          <h3>Machine learning and vision</h3>
+          <ul class="tags"><li>Scikit-learn</li><li>XGBoost</li><li>SHAP</li><li>DeepFace</li><li>RetinaFace</li><li>Feature engineering</li><li>Computer vision</li></ul>
+          <h3>Cloud and tools</h3>
+          <ul class="tags"><li>AWS Lambda</li><li>S3</li><li>DynamoDB</li><li>API Gateway</li><li>IAM</li><li>CloudWatch</li><li>Serverless architecture</li><li>FastAPI</li><li>Git</li><li>Gradio</li><li>Hugging Face Spaces</li><li>MATLAB</li><li>Figma (basic)</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="band writing" id="writing">
+      <h2>I write, too</h2>
+      <p>Read my articles on Medium.</p>
+      <a class="btn" href="https://medium.com/@pragyaagrasenmittal" target="_blank" rel="noopener">Read me on Medium</a>
+    </section>
+
+    <section class="band beyond" id="beyond">
+      <h2>Beyond code</h2>
+      <p>When I’m away from the keyboard, you’ll find me with a book, a brush or something half-made.</p>
+      <ul class="hobbies">
+        <li><span aria-hidden="true">📚</span>Reading</li>
+        <li><span aria-hidden="true">🎨</span>Painting</li>
+        <li><span aria-hidden="true">🌱</span>Gardening</li>
+        <li><span aria-hidden="true">📿</span>Jewellery making</li>
+        <li><span aria-hidden="true">✂️</span>DIY projects</li>
+      </ul>
+    </section>
+
+    <section class="band contact" id="contact">
+      <h2>Say hello</h2>
+      <p>Have a project, an internship or a question about my work? Write to me.</p>
+      <a class="btn big" href="mailto:pragyaagrasenmittal@gmail.com">pragyaagrasenmittal@gmail.com</a>
+    </section>
+  </main>
+
+  <footer>© <span id="year">2026</span> Pragya Mittal</footer>
+  <script src="script.js"></script>
+</body>
+</html>
